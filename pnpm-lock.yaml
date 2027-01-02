@@ -28,7 +28,7 @@ importers:
         version: 14.29.0
       figlet:
         specifier: ^1.7.0
-        version: 1.13.2
+        version: 1.13.3
       human-date:
         specifier: ^1.4.0
         version: 1.4.0
@@ -283,8 +283,8 @@ packages:
       picomatch:
         optional: true
 
-  figlet@1.13.2:
-    resolution: {integrity: sha512-8ZIa2T1vkK5eyt7CfJbJmoixdhiQ0XoYplCoR0sU/vINkNdCzxTVKH7nYECzMeP9hHF7D4Qb/BFcPMbwcdx1/g==}
+  figlet@1.13.3:
+    resolution: {integrity: sha512-lGn/33WmAAxbIzKgXG6ZvzDxOVrd8nJEsmwsvNrLWHSh7HeDNoR4+1bMAtUpsxVjL9Uzbd6CHCuAVhNmo+ERgA==}
     engines: {node: '>= 17.0.0'}
     hasBin: true
 
@@ -843,7 +843,7 @@ snapshots:
     optionalDependencies:
       picomatch: 4.0.5
 
-  figlet@1.13.2:
+  figlet@1.13.3:
     dependencies:
       commander: 14.0.3
 
